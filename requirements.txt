@@ -1,0 +1,5 @@
+opencv-python-headless
+pyzbar
+qrcode[pil]
+reportlab
+streamlit
